@@ -1,11 +1,14 @@
-import React from 'react'
+import React from "react";
+import NavbarContainer from "./myComponents/NavbarContainer";
 
 const App = () => {
   return (
-    <div>
+    <>
+      <div className="w-full h-screen bg-lime-200">
+        <NavbarContainer />
+      </div>
+    </>
+  );
+};
 
-    </div>
-  )
-}
-
-export default App
+export default App;
