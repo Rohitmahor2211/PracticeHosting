@@ -21,7 +21,7 @@ function MyNavbar() {
         </NavigationMenuItem>
 
         <NavigationMenuItem>
-          <NavigationMenuTrigger className="[&>svg]:hidden bg-transparent">Courses</NavigationMenuTrigger>
+          <NavigationMenuTrigger className=" bg-transparent">Courses</NavigationMenuTrigger>
           <NavigationMenuContent>
             <div className="flex">
               <div>
